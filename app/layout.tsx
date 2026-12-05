@@ -5,8 +5,8 @@ export const metadata: Metadata = {
   title: "Nuevas nutrias · Crecimiento infantil",
   description: "Registra y consulta el crecimiento de tus pequeños.",
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: "./favicon.svg",
+    shortcut: "./favicon.svg",
   },
 };
 
